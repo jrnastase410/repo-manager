@@ -1,0 +1,31 @@
+{
+  "name": "repo-manager",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "esbuild src/app.tsx --bundle --minify --format=esm --define:process.env.NODE_ENV=\"\\\"production\\\"\" --outfile=dist/app.js",
+    "start": "node src/server.ts",
+    "prestart": "npm run build",
+    "install:launcher": "npm run build && node scripts/install-launcher.mjs",
+    "lint": "oxlint src scripts test oxlint.config.ts",
+    "test": "npm run lint && tsc --noEmit && node --test"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@cloudflare/oxlint-config": "0.2.0",
+    "@types/node": "24.19.4",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.28.2",
+    "oxlint": "1.96.0",
+    "tsrs": "7.1.0-beta.tsrs9",
+    "typescript": "6.0.3"
+  }
+}
