@@ -1,6 +1,15 @@
-# Repo Manager
+<p align="center">
+  <img src="src/repo-manager.svg" width="96" height="96" alt="Repo Manager frog logo">
+</p>
+<h1 align="center">Repo Manager</h1>
+<p align="center">A Linux desktop dashboard for local Git checkouts. Pi is optional.</p>
+<p align="center">
+  <a href="https://github.com/jrnastase410/repo-manager/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/jrnastase410/repo-manager/ci.yml?branch=main&amp;style=for-the-badge&amp;label=CI" alt="CI status on main"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2F6B4F?style=for-the-badge" alt="License: MIT"></a>
+  <a href="#install-and-open"><img src="https://img.shields.io/badge/platform-Linux-163C34?style=for-the-badge" alt="Platform: Linux"></a>
+</p>
 
-Repo Manager is a local Linux desktop app for Git checkouts. See which checkouts have recent activity, which need skill updates, and which to review for cleanup. The dashboard runs on your machine. It does not contact Git remotes. Pi is optional.
+See which checkouts have recent activity, which need skill updates, and which to review for cleanup. The dashboard runs on your machine and does not contact Git remotes.
 
 ## Install and open
 
